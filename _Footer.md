@@ -1,0 +1,1 @@
+Dockmaster is ©️2016 Christopher Lutz, licensed under the [MIT License](https://github.com/chrisblutz/dockmaster/blob/master/LICENSE).
