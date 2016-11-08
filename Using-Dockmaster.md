@@ -1,1 +1,3 @@
-**The CLI for Dockmaster is currently undergoing a major update.**
+**Dockmaster** contains a command-line interface that can be accessed using the `dockmaster` command.  Calling `dockmaster` will trigger the building of the documentation.  There are also several other arguments you can add:
+- `--debug`: Provides additional output that can help diagnose a crash or bug
+- `--serve`: Serves the documentation through [WEBrick](https://en.wikipedia.org/wiki/WEBrick) after it is built
