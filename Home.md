@@ -5,10 +5,10 @@
 ## Command Usage
 **Dockmaster** is run using the `dockmaster` command.
 ```sh
-$ dockmaster
+$ dockmaster [--option]
 ```
 
-However, there are several options that can be added:
+There are several options that can be appended to the command:
 
 | Option                    | Function                                                                     |
 | ------------------------- | ---------------------------------------------------------------------------- |
@@ -17,8 +17,3 @@ However, there are several options that can be added:
 | `-s`, `--serve`           | Launches a `WEBrick` server for the generated files                          |
 | `-n`, `--no-build`        | Disables documentation generation (usually used alongside `-s`)              |
 | `-p`, `--include-private` | Includes private methods/fields in generation (these are omitted by default) |
-
-Final command usage:
-```sh
-$ dockmaster [--option]
-```
