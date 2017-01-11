@@ -5,7 +5,7 @@
 ## Command Usage
 **Dockmaster** is run using the `dockmaster` command.
 ```sh
-$ dockmaster [--option]
+$ dockmaster [--options]
 ```
 
 There are several options that can be appended to the command:
@@ -17,3 +17,19 @@ There are several options that can be appended to the command:
 | `-s`, `--serve`           | Launches a `WEBrick` server for the generated files                          |
 | `-n`, `--no-build`        | Disables documentation generation (usually used alongside `-s`)              |
 | `-p`, `--include-private` | Includes private methods/fields in generation (these are omitted by default) |
+
+### Subcommands
+
+#### `check`
+**Dockmaster**'s `check` command evaluates the quality of documentation in source files.
+
+The `check` command can be run by appending the command to the end of the `dockmaster` command:
+```sh
+$ dockmaster check [--options]
+```
+
+The `check` command also has options that can be added:
+
+| Option                    | Function                                                                           |
+| ------------------------- | ---------------------------------------------------------------------------------- |
+| `-u`, `--suggestions`     | Allows the `check` command to output suggestions for ways to improve documentation |
